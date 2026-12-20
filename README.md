@@ -64,5 +64,121 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Scanify is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://scanify.to
+Scanify provides a free URL scanning service that checks links for phishing, malware, and other security threats. Users can submit a URL and receive an instant verdict without needing to sign up. The platform focuses on quick, reliable link safety assessments for individuals and organizations.
+
+**Areas:** URL-Scanning · Security · Malware-Detection · Phishing-Protection · Free-Service
+
+## Scanify on APIs.io
+
+Everything profiled for Scanify is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/scanify-to/](https://apis.io/providers/scanify-to/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Scanify Checks API](https://apis.io/apis/scanify-to/scanify-to-checks-api/) — Judge a link or a domain
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Scanify Agentic Access](https://apis.io/agentic-access/scanify-to/scanify-to-agentic-access/)
+
+#### JSON Schema (2)
+
+The data models the API reads and writes.
+
+- [CheckRequest](https://apis.io/schemas/scanify-to/scanify-to-check-request/)
+- [CheckResult](https://apis.io/schemas/scanify-to/scanify-to-check-result/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Scanify API Rules](https://apis.io/rules/scanify-to/scanify-to-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Scanify Domain Security](https://apis.io/security/scanify-to/scanify-to-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Scanify Plans Pricing](https://apis.io/plans/scanify-to/scanify-to-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://scanify.to)
+- [Documentation](https://scanify.to/developers)
+- [Pricing](https://scanify.to/pricing)
+- [Blog](https://scanify.to/blog)
+- [Terms of service](https://scanify.to/terms)
+- [Privacy policy](https://scanify.to/privacy)
+- [GitHub](https://github.com/techkar1m)
+
+## API Evangelist rating
+
+**Kin Score 46.3** — developing · rubric 0.30.0 · scored 2026-12-20
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.3 |
+| Contract quality | 51.3 |
+| Contract governance | 79.1 |
+| Operational transparency | 4.8 |
+| Developer ergonomics | 18.3 |
+| Access clarity | 59.1 |
+
+**Agent readiness 55.0** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/scanify-to/](https://apis.io/providers/scanify-to/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Scanify: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/scanify-to/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
